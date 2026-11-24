@@ -1,0 +1,30 @@
+# Environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Personal / biometric data - NEVER commit
+database/*.db
+database/*.sqlite*
+backups/*
+secrets/*
+logs/*
+*.key
+.env
+
+# Keep empty folders in git
+!database/.gitkeep
+!backups/.gitkeep
+!secrets/.gitkeep
+!logs/.gitkeep
+
+# DeepFace model weights (downloaded automatically)
+.deepface/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+access_history*.csv

@@ -1,0 +1,12 @@
+# Python 3.10 or 3.11 (64-bit) on Windows 10/11
+customtkinter==5.2.2
+opencv-python==4.9.0.80
+numpy==1.26.4
+Pillow==10.4.0
+cryptography==43.0.3
+# Face recognition (DeepFace uses TensorFlow underneath)
+tensorflow==2.15.1
+deepface==0.0.93
+# Blink detection for liveness. Optional: if it fails to install, delete this
+# line - the app then uses only the head-movement liveness challenge.
+mediapipe==0.10.14
