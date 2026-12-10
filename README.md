@@ -118,3 +118,9 @@ GitHub: https://github.com/aseemraheem
 ---
 
 *Built as an educational project exploring AI-powered facial recognition and biometric access control.*
+
+
+## Latest Update
+
+This project demonstrates AI-powered face recognition,
+authorized user verification, and security monitoring.
