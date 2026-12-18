@@ -124,3 +124,18 @@ GitHub: https://github.com/aseemraheem
 
 This project demonstrates AI-powered face recognition,
 authorized user verification, and security monitoring.
+
+## Future Improvements
+
+- Improve face recognition accuracy.
+- Enhance liveness detection.
+- Add multi-user access management.
+- Improve biometric data protection.
+- Develop a more user-friendly dashboard.
+
+## Recent Updates
+
+- Improved face recognition functionality.
+- Added liveness detection support.
+- Enhanced the authentication workflow.
+
